@@ -1,0 +1,31 @@
+{
+  "research": [
+    {
+      "id": 1,
+      "title": "Sample Research Topic",
+      "description": "Brief description of the research.",
+      "year": 2024
+    }
+  ],
+  "activities": [
+    {
+      "id": 1,
+      "title": "Sample Activity",
+      "description": "Brief description of the activity.",
+      "year": 2024
+    }
+  ],
+  "works": [
+    {
+      "id": 1,
+      "title": "Sample Work",
+      "description": "Brief description of the work.",
+      "url": "https://github.com"
+    }
+  ],
+  "techStack": [
+    { "id": 1, "name": "Vue 3" },
+    { "id": 2, "name": "Vite" },
+    { "id": 3, "name": "Bootstrap" }
+  ]
+}
