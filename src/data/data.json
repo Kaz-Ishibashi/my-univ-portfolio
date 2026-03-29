@@ -1,31 +1,39 @@
 {
-  "research": [
+  "items": [
     {
-      "id": 1,
-      "title": "Sample Research Topic",
-      "description": "Brief description of the research.",
-      "year": 2024
-    }
-  ],
-  "activities": [
+      "id": "research-parkinson",
+      "title": "神経変性疾患の音声スクリーニング研究",
+      "period": "2024.04 - 2026.02",
+      "orgKeyword": "世界を良い方に変革する",
+      "skillKeyword": "Machine Learning (Python)",
+      "shortDesc": "発話音声を用いたパーキンソン病等の簡易スクリーニング手法の研究。",
+      "longDesc": "ここに詳細なアプローチや、解決した課題、苦労した点などを記述します。",
+      "imagePath": "/hero.png",
+      "detailUrl": "/research",
+      "relatedLinks": [
+        { "label": "GitHub", "url": "https://github.com/example" }
+      ]
+    },
     {
-      "id": 1,
-      "title": "Sample Activity",
-      "description": "Brief description of the activity.",
-      "year": 2024
-    }
-  ],
-  "works": [
+      "id": "activity-peer-support",
+      "title": "ピアサポートチームでの学生支援",
+      "period": "2023.04 - 継続中",
+      "orgKeyword": "心理的安全と最高の仲間",
+      "skillKeyword": "Team Building",
+      "shortDesc": "名工大ピアサポートにて、新入生支援やイベント企画を主導。",
+      "longDesc": "チームの心理的安全性を高めるためにどのような工夫をしたか、イベント成功までのプロセスを記述します。",
+      "imagePath": "/hero.png",
+      "detailUrl": "/activities"
+    },
     {
-      "id": 1,
-      "title": "Sample Work",
-      "description": "Brief description of the work.",
-      "url": "https://github.com"
+      "id": "activity-tedx",
+      "title": "TEDxNagoyaU 共同代表",
+      "period": "2024.08 - 2025.07",
+      "orgKeyword": "協働・共創・献身",
+      "skillKeyword": "Leadership",
+      "shortDesc": "大規模なカンファレンスイベントの企画・運営を共同代表として牽引。",
+      "longDesc": "多様なメンバーをまとめ上げ、ひとつのビジョンに向かって共創した経験について記述します。",
+      "imagePath": "/hero.png"
     }
-  ],
-  "techStack": [
-    { "id": 1, "name": "Vue 3" },
-    { "id": 2, "name": "Vite" },
-    { "id": 3, "name": "Bootstrap" }
   ]
 }
