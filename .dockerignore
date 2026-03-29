@@ -1,0 +1,14 @@
+# 不要なファイルをコンテナから除外
+node_modules
+dist
+build
+.git
+.gitignore
+.vscode
+.idea
+*.log
+tmp
+Dockerfile
+docker-compose.yml
+jsconfig.json
+README.md
