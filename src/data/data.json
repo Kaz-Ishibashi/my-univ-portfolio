@@ -2,6 +2,7 @@
   "items": [
     {
       "id": "research-parkinson",
+      "category": "research",
       "title": "神経変性疾患の音声スクリーニング研究",
       "period": "2024.04 - 2026.02",
       "orgKeyword": "世界を良い方に変革する",
@@ -16,6 +17,7 @@
     },
     {
       "id": "activity-peer-support",
+      "category": "activity",
       "title": "ピアサポートチームでの学生支援",
       "period": "2023.04 - 継続中",
       "orgKeyword": "心理的安全と最高の仲間",
@@ -27,6 +29,7 @@
     },
     {
       "id": "activity-tedx",
+      "category": "activity",
       "title": "TEDxNagoyaU 共同代表",
       "period": "2024.08 - 2025.07",
       "orgKeyword": "協働・共創・献身",
